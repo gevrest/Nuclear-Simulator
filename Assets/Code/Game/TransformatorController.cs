@@ -9,11 +9,18 @@ namespace Game
     {
         [SerializeField] ReactorController _reactorController;
         [SerializeField] TMP_Text _powerValue;
+        [Header("Values")]
+        [SerializeField] private float _startMoney = 1000f;
 
         private float _generationRate = 1f;
 
         public float Power { get; private set; }
         public float Money { get; private set; }
+
+        private void Awake()
+        {
+            Money = _startMoney;
+        }
 
         private void Start()
         {
@@ -46,6 +53,11 @@ namespace Game
             {
                 return false;
             }
+        }
+
+        public void TransferMoney(float money)
+        {
+            Money += money;
         }
 
         public void SetTransformatorData(TransformatorUpgradeData transformatorUpgradeData)

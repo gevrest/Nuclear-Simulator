@@ -135,5 +135,10 @@ namespace Game
 
             _warnTurbineTemperature = _maxTurbineTemperature - 50f;
         }
+
+        public float GetTurbineTemperature()
+        {
+            return _maxTurbineTemperature;
+        }
     }
 }   
