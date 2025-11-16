@@ -12,7 +12,7 @@ namespace Game
         [Header("Values")]
         [SerializeField] private float _startMoney = 1000f;
 
-        private float _generationRate = 1f;
+        private float _generationRate;
 
         public float Power { get; private set; }
         public float Money { get; private set; }
@@ -37,8 +37,8 @@ namespace Game
             while (true)
             {
                 yield return new WaitForSeconds(0.05f);
-                Power = _reactorController.TurbineTemperature * 5 - 100f;
-                Money += Power / 500 * _generationRate;
+                Power = (_reactorController.TurbineTemperature * 5 - 100f) * _generationRate;
+                Money += Power / 500;
             }
         }
 

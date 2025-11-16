@@ -66,6 +66,11 @@ namespace Game
             {
                 _reactorController.SetTurbineData(turbineUpgradeData);
             }
+
+            if (_transformatorData.TryGetDataByLevel(ReactorLevel, out TransformatorUpgradeData transformatorUpgradeData ))
+            {
+                _transformatorController.SetTransformatorData(transformatorUpgradeData);
+            }
             UpdateUpgradeInfo();
             SetElements();
         }

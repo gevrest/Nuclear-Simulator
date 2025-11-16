@@ -17,14 +17,14 @@ MonoBehaviour:
     UpgradeCost: 0
     MaxTemperature: 200
   - Level: 2
-    UpgradeCost: 5000
+    UpgradeCost: 2500
     MaxTemperature: 225
   - Level: 3
-    UpgradeCost: 10000
+    UpgradeCost: 5000
     MaxTemperature: 250
   - Level: 4
-    UpgradeCost: 15000
+    UpgradeCost: 7500
     MaxTemperature: 275
   - Level: 5
-    UpgradeCost: 20000
+    UpgradeCost: 10000
     MaxTemperature: 300
